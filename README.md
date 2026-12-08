@@ -105,6 +105,7 @@ Lista de espelhos: https://packagist.org/mirrors
 | [RouterKhanJS](https://github.com/PaulaoDev/router-khan-js) | Route system in javascript (ES6). |
 | [Bank Account Validator](https://github.com/moip/bank-account-validator-js) | Validador de contas bancárias. |
 | [Awesome Mask](https://github.com/moip/awesome-mask) | The awesome-mask runs with Vue.js and uses the vanilla-masker to make your form awesome with masks. |
+| [BarterScore Engine](https://github.com/barterscoreengine/barterscore) | Biblioteca JavaScript que calcula a paridade justa de troca (escambo) de suprimentos e serviços essenciais em cenários de crises humanitárias e colapso civil. |
 
 ### jQuery
 
