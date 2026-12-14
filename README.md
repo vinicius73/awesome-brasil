@@ -145,3 +145,4 @@ Lista de espelhos: https://packagist.org/mirrors
 | Projeto | Descrição |
 |---|---|
 | [Exata0mente](https://github.com/exata0mente/exata0mente.github.io) | Site colaborativo, construído com [Jekyll](https://jekyllrb.com/). Ótima opção para treinar CSS, HTML, FrontMatter, Liquid Template e gerar conteúdo|
+| [yoio](https://github.com/bitchballout/yoio-bot) | Chatbot brasileiro open source (MIT) de regras, sem IA: Yoio 3.0 Hummingbird, motor YIO-2, tentando ser comunicativo para o mundo todo. App Android v10.3 (comando `chance`) e site em https://yoio.is-a.software |
