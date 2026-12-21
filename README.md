@@ -145,3 +145,4 @@ Lista de espelhos: https://packagist.org/mirrors
 | Projeto | Descrição |
 |---|---|
 | [Exata0mente](https://github.com/exata0mente/exata0mente.github.io) | Site colaborativo, construído com [Jekyll](https://jekyllrb.com/). Ótima opção para treinar CSS, HTML, FrontMatter, Liquid Template e gerar conteúdo|
+| [Avalia Fácil](https://github.com/P4J3-1/avalia-facil) | Ferramenta gratuita que gera o link direto de avaliação do Google, QR code, placa para imprimir e conteúdo de etiqueta NFC para pequenos negócios. Roda 100% no navegador, sem coletar dados. |
