@@ -98,6 +98,7 @@ Lista de espelhos: https://packagist.org/mirrors
 
 | Projeto | Descrição |
 |---|---|
+| [BrForma](https://github.com/Arthyxs/brforma) | Validação local de CNPJ alfanumérico, CPF, boletos e GTIN em JavaScript e TypeScript, sem dependências. |
 | [Hasher](https://github.com/millermedeiros/hasher/) | Browser history manager for rich media websites. |
 | [Medium Editor](https://github.com/daviferreira/medium-editor) | Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution. |
 | [MOUT](http://moutjs.com/) | Modular JavaScript Utilities. |
